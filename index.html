@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prabodha & Kalani | Wedding Invitation</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="page-bg" id="pageBg"></div>
+  <div class="bg-overlay"></div>
+
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Play or pause music">♪</button>
+
+  <section class="intro-screen" id="introScreen">
+    <div class="intro-backdrop"></div>
+
+    <div class="envelope-wrapper">
+      <div class="envelope-seal" id="envelopeSeal">
+        <div class="seal-inner">Open</div>
+      </div>
+
+      <div class="envelope" id="envelope">
+        <div class="envelope-flap"></div>
+        <div class="envelope-body"></div>
+      </div>
+
+      <button id="openBtn" class="open-invite-btn" type="button">Open Invitation</button>
+    </div>
+  </section>
+
+  <main class="invitation hidden" id="invitation">
+
+    <section class="hero glass-card reveal">
+      <p class="eyebrow">Together with their families</p>
+
+      <h1 class="couple-names">Prabodha <span>&</span> Kalani</h1>
+
+
+<div class="parents-section">
+
+    <div class="parent-column">
+        <p class="parent-title">Son of</p>
+        <p>Mr. De Silva</p>
+        <p>Mrs. Dissanayake</p>
+    </div>
+
+    <div class="parents-divider"></div>
+
+    <div class="parent-column">
+        <p class="parent-title">Daughter of</p>
+        <p>Mr. Thennakoon</p>
+        <p>Mrs. Navarathna</p>
+    </div>
+
+</div>
+
+      <div class="hero-message-layout">
+        <div class="hero-message">
+          <p class="invite-line">
+    <b>Request the honour of your presence on their very special day...</b>
+</p>
+
+<p class="blessing-text">
+    After a decade of growing side by side,<br>
+    building an everlasting love that has become their home,<br>
+    from when they found each other in their blossoming youth<br>
+    at the age of seventeen,<br>
+    and choosing each other for three thousand five hundred seventy four days, and more.
+</p>
+
+<p class="invite-line">
+    <b>...To join the celebration of their final steps as two, and first steps as one.</b>
+</p>
+
+          <div class="date-badge">Thursday, 16 July 2026</div>
+
+         <div class="countdown-grid details-grid">
+
+<div class="count-box">
+<span>09.00</span>
+<small>AM Onwards</small>
+</div>
+
+<div class="count-box">
+<span>09.30</span>
+<small>Poruwa Ceremony</small>
+</div>
+
+<div class="count-box venue-box">
+<span>Venue</span>
+<small>
+Heritage Grand Badulla<br>
+Cristal Ballroom
+</small>
+</div>
+
+</div>
+        </div>
+
+        <div class="hero-side-image">
+          <img src="image12.jpg" alt="Prabodha and Kalani portrait">
+        </div>
+      </div>
+    </section>
+
+    <section class="countdown-section glass-card reveal">
+      <div class="section-head">
+        <p class="mini-title">Countdown</p>
+        <h2>Until Our Special Day</h2>
+      </div>
+
+      <div class="countdown-grid">
+        <div class="count-box">
+          <span id="days">0</span>
+          <small>Days</small>
+        </div>
+        <div class="count-box">
+          <span id="hours">0</span>
+          <small>Hours</small>
+        </div>
+        <div class="count-box">
+          <span id="minutes">0</span>
+          <small>Minutes</small>
+        </div>
+        <div class="count-box">
+          <span id="seconds">0</span>
+          <small>Seconds</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="location-section glass-card reveal">
+      <div class="section-head">
+        <p class="mini-title">Location</p>
+        <h2>Wedding Venue</h2>
+      </div>
+
+      <p class="location-text">
+        We will be delighted to welcome you at <strong>Heritage Grand Badulla, Cristal Ballroom</strong>,
+        where we celebrate this beautiful beginning together.
+      </p>
+
+      <div class="centered-actions">
+        <a
+          href="https://www.google.com/maps/dir//heritage+badulla/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3ae46213238f6bf3:0x324b5b0b7413f5a0?sa=X&ved=1t:155782&ictx=111"
+          class="gold-btn"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View Location
+        </a>
+      </div>
+    </section>
+
+    <section class="gallery-section glass-card reveal">
+      <div class="section-head">
+        <p class="mini-title">Memories</p>
+        <h2>Our Story in Moments</h2>
+      </div>
+
+      <div class="carousel-wrap">
+        <button class="carousel-btn prev" id="prevBtn" type="button" aria-label="Previous image">❮</button>
+
+        <div class="carousel-track-container">
+          <div class="carousel-track" id="carouselTrack"></div>
+        </div>
+
+        <button class="carousel-btn next" id="nextBtn" type="button" aria-label="Next image">❯</button>
+      </div>
+
+      <div class="carousel-dots" id="carouselDots"></div>
+    </section>
+
+    <section class="rsvp-section glass-card reveal">
+      <div class="section-head">
+        <p class="mini-title">Response</p>
+        <h2>A Note of Blessing</h2>
+      </div>
+
+      <p class="rsvp-message">
+        Your presence would mean so much to us. We would be grateful if you could kindly send us your response through WhatsApp.
+      </p>
+
+      <div class="rsvp-actions centered">
+        <a id="attendBtn" class="gold-btn" target="_blank" rel="noopener noreferrer">I will attend</a>
+        <a id="notAttendBtn" class="outline-btn" target="_blank" rel="noopener noreferrer">I will not attend</a>
+      </div>
+
+      <p class="rsvp-note">Tap a button above to reply instantly via WhatsApp.</p>
+    </section>
+
+    <footer class="footer-note reveal">
+      <p>We look forward to celebrating love, laughter, tradition, and a beautiful new beginning with you.</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
